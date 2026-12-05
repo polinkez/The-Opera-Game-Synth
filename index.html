@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Opera Game</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script>
+      if (location.protocol === 'file:' && !document.querySelector('head > script[type="module"]')) {
+        const link = document.createElement('a');
+        link.href = './The-Opera-Game.html';
+        link.textContent = 'Open The Opera Game';
+        document.getElementById('root').append(link);
+      }
+    </script>
+  </body>
+</html>
